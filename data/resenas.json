@@ -1,0 +1,15 @@
+{
+  "rating": 4.5,
+  "total": 135,
+  "distribution": { "5": 103, "4": 13, "3": 12, "2": 0, "1": 7 },
+  "checkedAt": "2026-12-09",
+  "source": "copia-manual",
+  "placeUrl": "https://www.google.com/maps/place/Automotores+Rios/@-34.5151789,-58.52985,17z/data=!4m8!3m7!1s0x95bcb0eb62ead551:0x53b37695941716f0!8m2!3d-34.5151789!4d-58.52985!9m1!1b1!16s%2Fg%2F1tg2lvv7",
+  "reviews": [
+    { "author": "Nadia Toloza", "rating": 5, "relativeDate": "hace 2 meses", "text": "Excelente atención. No tienen problema en mostrarte ningún auto ,super pacientes y predispuestos. Quiero destacar la excelente atención del vendedor durante todo el proceso fue muy amable, atento y predispuesto a responder todas mis consultas Fue una muy buena experiencia y, sin dudas, los recomiendo por su excelente atención y profesionalismo." },
+    { "author": "Gustavo Lagarejos", "rating": 5, "relativeDate": "hace 3 meses", "text": "La atención fue excelente, muy honestos y cumplidores en todo. Lo recomiendo." },
+    { "author": "Juan José Alonso", "rating": 5, "relativeDate": "hace 4 meses", "text": "Muy agradable todo ...me asesoraron re bien y me atendieron bien y rápido cada vez que me comuniqué....el auto impecable gracias a Dios muy contento 😀…", "truncated": true },
+    { "author": "Belu Ledesma", "rating": 5, "relativeDate": "hace 5 meses", "text": "La atención fue muy profesional y amable, y me sentí acompañada durante todo el proceso. Agradecer a Pame, la gestora, que fue un amor y me asesoró con mucha paciencia, respondió todas mis consultas y me hizo sentir muy cómoda. Y agradecer a Diego, que nos mostró el auto, nos explicó cada detalle y despejó todas mis dudas. Les recomiendo esta concesionaria por la excelente atención.", "ownerReply": "Gracias Belen !!!!! Nos encanta que estes satisfecha con todo, para nosotros es un merito seguir generando clientes tan atentos como vos." },
+    { "author": "Ezequiel carlos Vazquez", "rating": 5, "relativeDate": "hace un año", "text": "Compramos un auto, lo que dijeron, lo cumplieron, excelente atención, es una concesionaria íntegramente familiar, nos probaron el auto como debe ser, muchas gracias!!! Muy buena experiencia!" }
+  ]
+}
